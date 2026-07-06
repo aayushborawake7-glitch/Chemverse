@@ -1,0 +1,6 @@
+rdkit>=2023.03
+openmm>=8.1
+numpy
+fastapi>=0.100
+uvicorn[standard]
+pydantic>=2.0
